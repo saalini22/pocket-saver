@@ -1,6 +1,9 @@
 # 🐼 Pocket Saver
 
 Pocket Saver is a smart expense tracker web app built for college students with Python and Streamlit. It logs daily expenses, compares yesterday vs. today spending, triggers 15th-day savings target reminders (with an optional daily cut hint), and suggests category-based saving tips.
+## Live Demo
+
+https://pocket-saver-3dlierrfuoghggmt4zqocu.streamlit.app/
 
 ## Tech Stack
 - **Python**
