@@ -12,7 +12,6 @@ Pocket Saver is a smart expense tracker web app built for college students with 
 - `app.py` — Streamlit app with expense form, summary metrics, 15-day reminder, smart tips, date-wise history & CSV backup
 - `requirements.txt` — Python dependencies
 - `README.md` — Project documentation
-- `.gitignore` — Ignores local history file, cache & virtual environment
 - `.streamlit/config.toml` — Streamlit theme configuration
 
 ## Storage & Data Notes
